@@ -4,8 +4,6 @@
 
 Confronta una cartella sorgente con una libreria esistente, individua file con lo stesso nome e determina se si tratta dello stesso contenuto o di elementi diversi.
 
-![CheckPhoto](camera-logo-design-template-282a8ada2f727b29fb8811c0cc3d4b23_screen.jpg)
-
 ## Funzionalità
 
 - Confronto tra una cartella da controllare e una libreria fotografica.
