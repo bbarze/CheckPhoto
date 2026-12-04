@@ -4,8 +4,6 @@
 
 Confronta una cartella sorgente con una libreria esistente, individua file con lo stesso nome e determina se si tratta dello stesso contenuto o di elementi diversi.
 
-![CheckPhoto](camera-logo-design-template-282a8ada2f727b29fb8811c0cc3d4b23_screen.jpg)
-
 ## Funzionalità
 
 - Confronto tra una cartella da controllare e una libreria fotografica.
@@ -140,10 +138,4 @@ CheckPhoto/
 
 Questo progetto è distribuito sotto licenza **GNU General Public License v3.0 (GPL-3.0)**.
 
-Di conseguenza, chi utilizza, modifica o distribuisce il software deve rendere disponibile il codice sorgente delle versioni derivate secondo i termini della GPL-3.0.
-
 Testo completo della licenza: [GNU GPL v3](https://www.gnu.org/licenses/gpl-3.0.html).
-
-## Autore
-
-- [bbarze](https://github.com/bbarze)
